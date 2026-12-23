@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PATH = "C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe;C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe;${env.PATH}"
+        PATH = "C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe;${env.PATH}"
         IMAGE = "localhost:5000/student-demo-app"
     }
     stages {
@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Build and Test') {
             steps {
-                bat 'python -m py_compile app.py'
+                bat 'C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe -m py_compile app.py'
             }
         }
         stage('Build and Tag') {
