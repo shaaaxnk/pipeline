@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PATH = "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313;C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/Scripts;C:/Users/STUDENT/AppData/Local/DockerDesktop/resources/bin;${env.PATH}"
+        PATH = "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313;C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/Scripts;C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker;${env.PATH}"
         IMAGE = "localhost:5000/student-demo-app"
     }
     stages {
